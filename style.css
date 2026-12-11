@@ -389,4 +389,10 @@ footer .button { margin-bottom: 1.5rem; }
 @media print {
     nav, .blob, footer, .button { display: none !important; }
     body { background: #fff; }
-}
+}
+/* Christmas Scene stills */
+.stills-gallery { display: grid; gap: 30px; max-width: 900px; margin: 0 auto; }
+.stills-gallery figure { margin: 0; }
+.stills-gallery img { width: 100%; height: auto; display: block; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+.stills-gallery figcaption { text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-top: 10px; }
+.video-soon { text-align: center; margin: 30px auto 0; padding: 10px 22px; width: fit-content; border: 2px dashed #ff53ba; border-radius: 999px; color: #c2006e; letter-spacing: 1px; }

@@ -30,23 +30,18 @@
         <p class="project-date">Fall 2026</p>
         <p class="lead">An interactive 3D living room at Christmas, built in OpenGL for CS 537.</p>
 
-        <h2 id="videos" class="gradient-text section-title" style="margin-top: 50px;">Videos</h2>
-        <div class="video-grid">
-            <figure class="video-slot">
-                <video controls playsinline preload="metadata" poster="OpenGL_Contents/christmas-scene-still.jpg">
-                    <source src="OpenGL_Contents/christmas-scene-demo.mp4" type="video/mp4">
-                    Your browser does not support embedded video.
-                </video>
-                <figcaption>Demo: blinking lights, fire, snow, shading and projection modes.</figcaption>
+        <h2 id="stills" class="gradient-text section-title" style="margin-top: 50px;">Stills</h2>
+        <div class="stills-gallery">
+            <figure>
+                <img src="OpenGL_Contents/christmas-scene-still.jpg" alt="Shaded Christmas scene with a lit tree, presents, fireplace and snow coming through the window">
+                <figcaption>Final render: Phong lighting, textures and shadow mapping.</figcaption>
             </figure>
-
-            <!-- VIDEO 2: put the file in OpenGL_Contents/ and replace the placeholder div below with:
-                 <video controls muted playsinline preload="metadata"><source src="OpenGL_Contents/YOUR-FILE.mp4" type="video/mp4"></video> -->
-            <figure class="video-slot">
-                <div class="video-placeholder">Second video coming soon</div>
-                <figcaption>Video 2</figcaption>
+            <figure>
+                <img loading="lazy" src="OpenGL_Contents/christmas-scene-wireframe.jpg" alt="The same scene in wireframe polygon mode">
+                <figcaption>Wireframe mode, showing the geometry behind the scene.</figcaption>
             </figure>
         </div>
+        <p class="video-soon">&#9654; Video coming soon</p>
 
         <div class="card" style="text-align: left; margin-top: 60px;">
             <h2 class="card-heading">Project Overview</h2>
@@ -95,14 +90,6 @@
                 <li><strong>O:</strong> orthographic / perspective &middot; <strong>P:</strong> polygon mode &middot; <strong>S:</strong> shading model</li>
                 <li><strong>+ / -:</strong> scale the scene &middot; <strong>Q / Esc:</strong> exit</li>
             </ul>
-        </div>
-
-        <h2 class="gradient-text section-title" style="margin-top: 60px;">Stills</h2>
-        <div class="project-showcase" style="background: var(--card-bg); padding: 30px; border: 1px solid rgba(0, 0, 0, 0.05); border-radius: 28px;">
-            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-                <img loading="lazy" src="OpenGL_Contents/christmas-scene-still.jpg" alt="Shaded Christmas scene with a lit tree, presents, fireplace and snow coming through the window" style="flex: 1; min-width: 250px; max-width: 48%; height: auto; border-radius: 12px;">
-                <img loading="lazy" src="OpenGL_Contents/christmas-scene-wireframe.jpg" alt="The same scene in wireframe polygon mode" style="flex: 1; min-width: 250px; max-width: 48%; height: auto; border-radius: 12px;">
-            </div>
         </div>
 
         <div style="text-align: center; margin-top: 80px;">
