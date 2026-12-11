@@ -303,7 +303,90 @@ footer {
     color: var(--text-muted);
 }
 
-@media (max-width: 768px) {
-    nav a { font-size: 0.8rem; }
-    nav { padding: 1rem 5%; }
+/* Cards as links */
+a.project-card { text-decoration: none; color: inherit; cursor: pointer; }
+a.project-card .project-card-content { transition: transform 0.3s ease; }
+a.project-card:hover .project-card-content,
+a.project-card:focus-visible .project-card-content { transform: translateY(-4px); }
+
+/* Keyboard focus */
+a:focus-visible, button:focus-visible, input:focus-visible, .button:focus-visible {
+    outline: 3px solid #ff35ae;
+    outline-offset: 3px;
 }
+
+.button-outline {
+    background: transparent;
+    color: #d6007a !important;
+    border: 2px solid #ff53ba;
+}
+
+.hero-actions, .center-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 2rem !important;
+}
+.center-actions { margin-top: 40px !important; }
+
+footer .button { margin-bottom: 1.5rem; }
+
+.page-title { font-size: clamp(2rem, 7vw, 50px); text-align: center; margin-bottom: 10px; }
+.lead { text-align: center; color: var(--text-muted); max-width: 680px; margin: 0 auto; }
+.card-heading { margin-top: 0; font-size: 1.4rem; }
+.card a, .lead a { color: #c2006e; }
+
+/* Responsive embeds and galleries */
+.video-embed { width: 100%; max-width: 800px; aspect-ratio: 16 / 9; height: auto; border: none; }
+
+.project-date { text-align: center; color: var(--text-muted); margin: 0 0 10px; letter-spacing: 1px; }
+.project-card-content p.card-date { font-size: 0.8rem; opacity: 0.85; margin: -4px 0 8px; letter-spacing: 1px; }
+
+/* Video slots */
+.video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+.video-slot { margin: 0; }
+.video-slot video, .video-placeholder { width: 100%; aspect-ratio: 16 / 9; border-radius: 20px; background: #000; display: block; }
+.video-placeholder { display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.7); background: linear-gradient(135deg, #2a0018, #5a1040); }
+.video-slot figcaption { text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-top: 8px; }
+
+/* Teaching: slide viewer */
+.slide-viewer { text-align: center; }
+.slide-frame img { width: 100%; height: auto; border-radius: 20px; display: block; }
+.slide-frame img[hidden] { display: none; }
+.slide-controls { display: flex; justify-content: center; align-items: center; gap: 20px; margin-top: 16px; }
+.slide-controls .button { border: none; cursor: pointer; font-size: 1.1rem; }
+
+/* Teaching: simulator */
+.sim-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 20px 0; }
+.sim-fields label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
+.sim-fields input { font: inherit; padding: 8px 12px; border-radius: 12px; border: 1px solid rgba(0,0,0,0.2); background: #fff; }
+.simulator .note { font-size: 0.9rem; color: var(--text-muted); text-align: center; }
+
+/* CV */
+.cv h3 { margin-bottom: 0; }
+.cv-meta { margin: 2px 0 6px; font-size: 0.9rem; color: var(--text-muted) !important; }
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 30px; }
+.tag-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.tag-list li { padding: 4px 12px; border-radius: 20px; background: rgba(255, 83, 186, 0.1); font-size: 0.9rem; }
+
+@media (max-width: 768px) {
+    nav { padding: 1rem 5%; flex-wrap: wrap; gap: 0.5rem; }
+    nav ul { flex-wrap: wrap; gap: 0.4rem 1rem; padding: 0; margin: 0; }
+    nav a { font-size: 0.85rem; }
+    .hero { padding: 70px 20px; }
+    .container { padding: 50px 5%; }
+    .card { padding: 24px; }
+    /* Let gallery images use the full width on small screens */
+    .project-showcase { padding: 16px !important; }
+    .project-showcase img, .project-showcase div[style*="max-width"] { max-width: 100% !important; min-width: 0 !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+@media print {
+    nav, .blob, footer, .button { display: none !important; }
+    body { background: #fff; }
+}

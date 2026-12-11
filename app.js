@@ -10,7 +10,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // Subtle Card Parallax Effect
-const cards = document.querySelectorAll('.card');
+const cards = document.querySelectorAll('.card:not(.no-tilt)');
 cards.forEach(card => {
     card.addEventListener('mousemove', (e) => {
         const rect = card.getBoundingClientRect();

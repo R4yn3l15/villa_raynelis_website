@@ -13,7 +13,7 @@
   "license": "UNLICENSED",
   "author": "Raynelis Villa",
   "type": "module",
-  "main": "script.js",
+  "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
