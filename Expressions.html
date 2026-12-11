@@ -7,25 +7,27 @@
     <link rel="stylesheet" href="./style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Major+Mono+Display&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jura:wght@300..700&family=Major+Mono+Display&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="blob" style="top: 10%; left: 10%;"></div>
-    <div class="blob" style="bottom: 20%; right: 10%; background: radial-gradient(circle, rgba(248, 56, 130, 0.2) 0%, rgba(0,0,0,0) 50%);"></div>
+    <div aria-hidden="true" class="blob" style="top: 10%; left: 10%;"></div>
+    <div aria-hidden="true" class="blob" style="bottom: 20%; right: 10%; background: radial-gradient(circle, rgba(248, 56, 130, 0.2) 0%, rgba(0,0,0,0) 50%);"></div>
 
-    <nav>
+    <nav aria-label="Main">
         <a href="index.html" class="logo-text">R. Villa</a>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="work.html">Projects</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="cv.html">CV</a></li>
             <li><a href="blog.html">Blog</a></li>
             <li><a href="https://www.linkedin.com/in/raynelis-v/">LinkedIn</a></li>
         </ul>
     </nav>
 
     <main class="container">
-        <h1 class="gradient-text" style="margin-bottom: 20px; font-size: 50px; text-align: center;">Expressions (Closer)</h1>
+        <h1 class="gradient-text" style="margin-bottom: 20px; font-size: 50px; text-align: center;">Expressions</h1>
+        <p class="project-date">Fall 2025</p>
         
         <h1 id="visuals" class="gradient-text" style="margin: 40px 0 20px 0; text-align: center;">Interactive Visuals</h1>
         <div class="project-showcase" style="background: var(--card-bg); padding: 30px; border: 1px solid rgba(0, 0, 0, 0.05); border-radius: 28px; text-align: center;">
@@ -35,20 +37,26 @@
                             frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" 
                             referrerpolicy="strict-origin-when-cross-origin" 
                             style="position:absolute;top:0;left:0;width:100%;height:100%;" 
-                            title="PSDraft2.Water.Video"></iframe>
+                            title="Expressions: final interactive visuals"></iframe>
                 </div>
             </div>
-            <p style="color: var(--text-muted); margin-top: 20px;">Real-time generative visuals driven by facial pose recognition.</p>
+            <p style="color: var(--text-muted); margin-top: 20px;">Real-time generative visuals driven by facial expressions.</p>
         </div>
 
         <div class="card" style="text-align: left; margin-top: 60px;">
-            <h3>Concept: Closer</h3>
-            <p>An interactive visual experience exploring relationships and interactions within a space through real-time generative visuals. This project utilizes pose recognition to influence 3D environments.</p>
+            <h3>Concept</h3>
+            <p>Expressions is an interactive installation that turns a viewer's facial movements into real-time art. A webcam reads the face, and those inputs set new positions for a TouchDesigner particle system, so every expression changes what appears on screen.</p>
+            <br>
+            <h3>Recognition</h3>
+            <p>Selected for the Interactive Design category at the TrikFilm International Festival (2025).</p>
+            <br>
+            <h3>My Role</h3>
+            <p>Programmed state-driven logic in Python for time-based transitions in the particle visuals.</p>
             <br>
             <h3>Tools & Resources</h3>
             <ul>
                 <li>TouchDesigner</li>
-                <li>OpenCV & TensorFlow (Pose Recognition via Webcam)</li>
+                <li>OpenCV &amp; TensorFlow (face tracking via webcam)</li>
                 <li>ParticlesGPU</li>
             </ul>
         </div>
@@ -91,9 +99,9 @@
         <h1 class="gradient-text" style="margin: 60px 0 20px 0; text-align: center;">Visual Stills</h1>
         <div class="project-showcase" style="margin-top: 40px; background: var(--card-bg); padding: 30px; border: 1px solid rgba(0, 0, 0, 0.05); border-radius: 28px;">
             <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-                <img src="Expressions_Contents/Still%201.png" alt="Still 1" style="flex: 1; min-width: 250px; max-width: 32%; height: auto; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 12px;">
-                <img src="Expressions_Contents/Still%202.png" alt="Still 2" style="flex: 1; min-width: 250px; max-width: 32%; height: auto; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 12px;">
-                <img src="Expressions_Contents/Still%203.png" alt="Still 3" style="flex: 1; min-width: 250px; max-width: 32%; height: auto; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 12px;">
+                <img src="Expressions_Contents/Still%201.png" alt="Expressions particle visual, still 1" style="flex: 1; min-width: 250px; max-width: 32%; height: auto; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 12px;">
+                <img src="Expressions_Contents/Still%202.png" alt="Expressions particle visual, still 2" style="flex: 1; min-width: 250px; max-width: 32%; height: auto; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 12px;">
+                <img src="Expressions_Contents/Still%203.png" alt="Expressions particle visual, still 3" style="flex: 1; min-width: 250px; max-width: 32%; height: auto; border: 1px solid rgba(0, 0, 0, 0.1); border-radius: 12px;">
             </div>
         </div>
 
@@ -105,7 +113,7 @@
                     <iframe src="https://player.vimeo.com/video/1148949504?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" 
                             frameborder="0" allow="autoplay; fullscreen; picture-in-picture" 
                             style="position:absolute; top: 50%; left: 50%; width: 105%; height: 105%; transform: translate(-50%, -50%); object-fit: cover;" 
-                            title="PSDraft1.Fire.Video"></iframe>
+                            title="Prototype draft 1: fire"></iframe>
                     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10;" oncontextmenu="return false;"></div>
                 </div>
 
@@ -113,7 +121,7 @@
                     <iframe src="https://player.vimeo.com/video/1148949518?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" 
                             frameborder="0" allow="autoplay; fullscreen; picture-in-picture" 
                             style="position:absolute; top: 50%; left: 50%; width: 110%; height: 110%; transform: translate(-50%, -50%); object-fit: cover;" 
-                            title="PSDraft2.Water.Video"></iframe>
+                            title="Prototype draft 2: water"></iframe>
                     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10;" oncontextmenu="return false;"></div>
                 </div>
 
@@ -121,7 +129,7 @@
                     <iframe src="https://player.vimeo.com/video/1148949531?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" 
                             frameborder="0" allow="autoplay; fullscreen; picture-in-picture" 
                             style="position:absolute; top: 50%; left: 50%; width: 100%; height: 100%; transform: translate(-50%, -50%); object-fit: cover;" 
-                            title="PSDraft3.Dust.Video"></iframe>
+                            title="Prototype draft 3: dust"></iframe>
                     <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10;" oncontextmenu="return false;"></div>
                 </div>
 
@@ -134,10 +142,10 @@
     </main>
 
     <footer>
-        <p>&copy; 2025 Raynelis Villa. Built using OpenCV & TensorFlow.</p>
+        <p>&copy; 2026 Raynelis Villa.</p>
     </footer>
 
     <script src="https://player.vimeo.com/api/player.js"></script>
-    <script src="script.js"></script>
+    <script src="app.js"></script>
 </body>
-</html>
+</html>

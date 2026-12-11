@@ -3,22 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Raynelis Villa</title>
+    <title>Working Women Second Shift | Raynelis Villa</title>
     <link rel="stylesheet" href="./style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Major+Mono+Display&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jura:wght@300..700&family=Major+Mono+Display&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="blob" style="top: 10%; left: 10%;"></div>
-    <div class="blob" style="bottom: 20%; right: 10%; background: radial-gradient(circle, rgba(248, 56, 130, 0.2) 0%, rgba(0,0,0,0) 50%);"></div>
+    <div aria-hidden="true" class="blob" style="top: 10%; left: 10%;"></div>
+    <div aria-hidden="true" class="blob" style="bottom: 20%; right: 10%; background: radial-gradient(circle, rgba(248, 56, 130, 0.2) 0%, rgba(0,0,0,0) 50%);"></div>
 
-    <nav>
+    <nav aria-label="Main">
         <a href="index.html" class="logo-text">R. Villa</a>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="work.html">Projects</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="cv.html">CV</a></li>
             <li><a href="blog.html">Blog</a></li>
             <li><a href="https://www.linkedin.com/in/raynelis-v/">LinkedIn</a></li>
         </ul>
@@ -26,6 +27,7 @@
 
     <main class="container">
         <h1 class="gradient-text" style="margin-bottom: 20px; font-size: 50px; text-align: center;">Working Women Second Shift</h1>
+        <p class="project-date">Spring 2026</p>
 
         <h1 id="posters" class="gradient-text" style="margin: 40px 0 20px 0; text-align: center;">Poster</h1>
         <div class="project-showcase" style="background: var(--card-bg); padding: 30px; border: 1px solid rgba(0, 0, 0, 0.05); border-radius: 28px;">
@@ -35,14 +37,15 @@
                      onmouseleave="const img = this.querySelector('img'); img.style.transform = 'scale(1)'; img.style.transformOrigin = 'center center';">
                     
                     <img src="./Gender_Contents/gender_print.jpg" 
-                         alt="Poster 1" 
+                         alt="Working Women Second Shift poster with charts on women's unpaid labor" 
                          style="width: 100%; height: auto; display: block; cursor: zoom-in; transition: transform 0.1s ease, transform-origin 0.1s ease;">
                 </div>
             </div>
         </div>
 
         <div class="card" style="text-align: left; margin-top: 60px;">
-            <h3>A Social Poster</h3>
+            <h3>A Data Visualization Poster</h3>
+            <p><strong>Course:</strong> Data Visualization &middot; <strong>Role:</strong> Solo project. I did the research, data work and design myself.</p>
             <p>This project was created to bring social awareness on gender inequality gaps through visuals. This campaign includes a poster that 
                 presents the idea of women working the second shift. The second shift is the unpaid labor that women do outside of their career working hours.</p>
             <br>
@@ -58,9 +61,7 @@
                 
                 <div style="margin-bottom: 30px; position: relative;">
                     <div style="position: absolute; left: -39px; top: 5px; width: 15px; height: 15px; border-radius: 50%; background: var(--mesh-grad);"></div>
-                    <a href="#ideations" style="text-decoration: none;">
-                        <h4 style="margin: 0; color: var(--text-main); cursor: pointer;">Week 1 & 2: Concept & Research</h4>
-                    </a>
+                    <h4 style="margin: 0; color: var(--text-main);">Week 1 &amp; 2: Concept &amp; Research</h4>
                     <p style="margin: 5px 0; font-size: 0.95rem;">Notes and Assignment thoughts:</p>
                     <p style="margin: 5px 0; font-size: 0.95rem; color: var(--text-muted);">
                         My topic is gendered labor and the second-shift. This topic covers how gender roles and responsibilities affect women's work-life and the changes that happen in household. This data includes information on household income, number of children, age, hours worked per week, occupation, and self-employment status. This data is a sample from a large data set from IPUMS (US Census Data for social, economic, and health research). This data is from tens of thousands of households so I adjusted the sample size on the website. I can add more relevant columns to the data if I find anything interesting when creating graphs.
@@ -93,7 +94,7 @@
                      onmouseleave="const img = this.querySelector('img'); img.style.transform = 'scale(1)'; img.style.transformOrigin = 'center center';">
                     
                      <img src="./Gender_Contents/gender_prototype.png"
-                          alt="Prototype"
+                          alt="Early prototype of the poster layout"
                           style="width: 100%; height: auto; display: block; cursor: zoom-in; transition: transform 0.1s ease, transform-origin 0.1s ease;">
                 </div>
             </div>
@@ -108,6 +109,6 @@
         <p>&copy; 2026 Raynelis Villa.</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>

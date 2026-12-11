@@ -3,85 +3,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Raynelis Villa</title>
+    <title>Projects | Raynelis Villa</title>
     <link rel="stylesheet" href="./style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Major+Mono+Display&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Jura:wght@300..700&family=Major+Mono+Display&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="blob" style="top: 10%; left: 10%;"></div>
-    <div class="blob" style="bottom: 20%; right: 10%; background: radial-gradient(circle, rgba(248, 56, 130, 0.2) 0%, rgba(0,0,0,0) 50%);"></div>
+    <div aria-hidden="true" class="blob" style="top: 10%; left: 10%;"></div>
+    <div aria-hidden="true" class="blob" style="bottom: 20%; right: 10%; background: radial-gradient(circle, rgba(248, 56, 130, 0.2) 0%, rgba(0,0,0,0) 50%);"></div>
 
-    <nav>
+    <nav aria-label="Main">
         <a href="index.html" class="logo-text">R. Villa</a>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="work.html">Projects</a></li>
+            <li><a href="teaching.html">Teaching</a></li>
+            <li><a href="cv.html">CV</a></li>
             <li><a href="blog.html">Blog</a></li>
             <li><a href="https://www.linkedin.com/in/raynelis-v/">LinkedIn</a></li>
         </ul>
     </nav>
 
-    <section class="container">
+    <main class="container">
         <h1 class="section-title gradient-text">Creations and Works</h1>
         <div class="grid">
-            <div class="project-card" onclick="location.href='Delicacy.html'" style="cursor:pointer; --bg-image: url('https://img.youtube.com/vi/x5743tWM0eY/hqdefault.jpg');">
+            <a class="project-card" href="Callena.html">
+                <img class="project-card-bg" src="./Callena_Contents/still-03.jpg" alt="">
                 <div class="project-card-content">
-                    <h3>Delicacy</h3>
-                    <p>A restaurant cleanliness rating website.</p>
+                    <h3>Callena</h3>
+                    <p class="card-date">Fall 2026</p>
+                    <p>A 3D character I modeled, textured, rigged and animated in Cinema 4D.</p>
                 </div>
-            </div>
+            </a>
 
-            <div class="project-card" onclick="location.href='Gender_Inequalities.html'" style="cursor:pointer;">
-                <img class="project-card-bg" src="./Gender_Contents/gender_print.jpg" alt="">
-                <div class="project-card-content">
-                    <h3>Working Women Second Shift</h3>
-                    <p>A gender-inequality poster.</p>
-                </div>
-            </div>
-            
-            <div class="project-card" onclick="location.href='Loneliness_Inequalities.html'" style="cursor:pointer;">
-                <img class="project-card-bg" src="./Loneliness_Contents/Prototype_Final-01.jpg" alt="">
-                <div class="project-card-content">
-                    <h3>Loneliness Mirrors Social Inequalities</h3>
-                    <p>A loneliness campaign poster and social media story collection.</p>
-                </div>
-            </div>
-            
-            <div class="project-card" onclick="location.href='Expressions.html'" style="cursor:pointer;">
+            <a class="project-card" href="Expressions.html">
                 <img class="project-card-bg" src="./Expressions_Contents/Still%201.png" alt="">
                 <div class="project-card-content">
                     <h3>Expressions</h3>
-                    <p>An interactive installation created with TouchDesigner that uses facial expressions to alter particle effect visuals.</p>
+                    <p class="card-date">Fall 2025</p>
+                    <p>An interactive TouchDesigner installation where facial expressions shape real-time particle visuals.</p>
                 </div>
-            </div>
+            </a>
 
-            <div class="project-card no-image" onclick="location.href='Neonova.html'" style="cursor:pointer;">
+            <a class="project-card" href="ChristmasScene.html">
+                <img class="project-card-bg" src="./OpenGL_Contents/christmas-scene-still.jpg" alt="">
+                <div class="project-card-content">
+                    <h3>Christmas Scene</h3>
+                    <p class="card-date">Fall 2026</p>
+                    <p>An interactive 3D OpenGL living room with blinking tree lights, a flickering fire, falling snow and shadows.</p>
+                </div>
+            </a>
+
+            <a class="project-card" href="Delicacy.html" style="--bg-image: url('https://img.youtube.com/vi/x5743tWM0eY/hqdefault.jpg');">
+                <div class="project-card-content">
+                    <h3>Delicacy</h3>
+                    <p class="card-date">Spring 2026</p>
+                    <p>A restaurant cleanliness rating web app built by a team of four.</p>
+                </div>
+            </a>
+
+            <a class="project-card" href="Gender_Inequalities.html">
+                <img class="project-card-bg" src="./Gender_Contents/gender_print.jpg" alt="">
+                <div class="project-card-content">
+                    <h3>Working Women Second Shift</h3>
+                    <p class="card-date">Spring 2026</p>
+                    <p>A data visualization poster on gender inequality, made solo for a Data Visualization course.</p>
+                </div>
+            </a>
+
+            <a class="project-card" href="Loneliness_Inequalities.html">
+                <img class="project-card-bg" src="./Loneliness_Contents/Prototype_Final-01.jpg" alt="">
+                <div class="project-card-content">
+                    <h3>Loneliness Mirrors Social Inequalities</h3>
+                    <p class="card-date">Fall 2025</p>
+                    <p>A loneliness campaign of posters and social media stories, made solo for Design I.</p>
+                </div>
+            </a>
+
+            <a class="project-card no-image" href="Neonova.html">
                 <div class="project-card-content">
                     <h3>Neonova: IoT Hugs The Lanes</h3>
-                    <p>Software documentation for IoT Hugs The Lanes covering architecture for an automated self-driving vehicle software.</p>
+                    <p class="card-date">Fall 2025</p>
+                    <p>Software documentation covering the architecture of automated self-driving vehicle software.</p>
                 </div>
-            </div>
+            </a>
+
+            <a class="project-card no-image" href="teaching.html">
+                <div class="project-card-content">
+                    <h3>Beats &amp; Variables</h3>
+                    <p class="card-date">Fall 2026</p>
+                    <p>A lesson on AI variables, with an Afrobeat simulator students use to build their own beats.</p>
+                </div>
+            </a>
         </div>
 
-        <h1 class="section-title gradient-text" style="text-align: center; margin-top: 60px;">Fan-Made Mockups</h1>
+        <h2 class="section-title gradient-text" style="margin-top: 60px;">Fan-Made Mockups</h2>
         <div class="grid" style="justify-items: center; align-items: center;">
-            <iframe src="https://www.behance.net/embed/project/207344629?ilo0=1" 
-                    height="316" width="100%" 
-                    style="max-width: 404px; border-radius: 15px; border: 1px solid rgba(0,0,0,0.05);" 
-                    allowfullscreen lazyload frameborder="0" allow="clipboard-write" 
-                    refererPolicy="strict-origin-when-cross-origin"></iframe>
+            <iframe src="https://www.behance.net/embed/project/207344629?ilo0=1"
+                    title="Fan-made mockup on Behance (1)"
+                    height="316" width="100%"
+                    style="max-width: 404px; border-radius: 15px; border: 1px solid rgba(0,0,0,0.05);"
+                    allowfullscreen loading="lazy" allow="clipboard-write"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-            <iframe src="https://www.behance.net/embed/project/207344937?ilo0=1" 
-                    height="316" width="100%" 
-                    style="max-width: 404px; border-radius: 15px; border: 1px solid rgba(0,0,0,0.05);" 
-                    allowfullscreen lazyload frameborder="0" allow="clipboard-write" 
-                    refererPolicy="strict-origin-when-cross-origin"></iframe>
+            <iframe src="https://www.behance.net/embed/project/207344937?ilo0=1"
+                    title="Fan-made mockup on Behance (2)"
+                    height="316" width="100%"
+                    style="max-width: 404px; border-radius: 15px; border: 1px solid rgba(0,0,0,0.05);"
+                    allowfullscreen loading="lazy" allow="clipboard-write"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
-    </section>
+    </main>
 
-    <script src="script.js"></script>
+    <footer>
+        <p>&copy; 2026 Raynelis Villa.</p>
+    </footer>
+
+    <script src="app.js"></script>
 </body>
 </html>
